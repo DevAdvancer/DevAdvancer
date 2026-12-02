@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+  <title id="title">DevAdvancer</title>
+  <desc id="desc">A workbench illustration for Abhirup Kumar. Circuit traces connect a terminal, a web form, and a Linux kernel chip.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1120" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17283A"/>
+      <stop offset="1" stop-color="#0B151F"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8FAEBC" opacity=".25"/>
+    </pattern>
+    <clipPath id="plate"><rect x="1" y="1" width="1118" height="298" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#plate)">
+    <rect width="1120" height="300" fill="url(#background)"/>
+    <rect width="1120" height="300" fill="url(#grid)"/>
+    <path d="M565 28V272" stroke="#52677A" stroke-width="1" stroke-dasharray="3 7"/>
+    <path d="M32 57V32H57M1063 32H1088V57M32 243V268H57M1063 268H1088V243" fill="none" stroke="#627889" stroke-width="1.5"/>
+  </g>
+  <rect x="1" y="1" width="1118" height="298" rx="22" fill="none" stroke="#52677A" stroke-width="2"/>
+
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text x="62" y="92" font-size="18" letter-spacing="2.5" fill="#93E8C9">@DEVADVANCER</text>
+    <text x="60" y="159" font-size="54" font-weight="700" letter-spacing="-2" fill="#F2F8FC">Developer</text>
+    <text x="60" y="217" font-size="54" font-weight="700" letter-spacing="-2" fill="#F2F8FC">workbench<tspan fill="#F9AC85">.</tspan></text>
+  </g>
+
+  <!-- Traces connect the three project symbols. -->
+  <g fill="none" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M692 152V181H824V194M784 111H860" stroke="#93E8C9"/>
+    <path d="M954 161V213H926V228H888" stroke="#93B9F3"/>
+    <circle cx="824" cy="181" r="5" fill="#0B151F" stroke="#93E8C9"/>
+    <circle cx="822" cy="111" r="5" fill="#0B151F" stroke="#93E8C9"/>
+    <circle cx="926" cy="213" r="5" fill="#0B151F" stroke="#93B9F3"/>
+  </g>
+
+  <!-- Nexterm -->
+  <g stroke="#93E8C9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="622" y="67" width="162" height="85" rx="10" fill="#112D32"/>
+    <path d="M623 92H783M648 110L657 119L648 128M669 128H686" fill="none"/>
+    <circle cx="637" cy="80" r="2" fill="#93E8C9" stroke="none"/>
+    <circle cx="648" cy="80" r="2" fill="#93E8C9" stroke="none"/>
+    <circle cx="659" cy="80" r="2" fill="#93E8C9" stroke="none"/>
+  </g>
+
+  <!-- Formethica -->
+  <g stroke="#93B9F3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="860" y="63" width="168" height="98" rx="10" fill="#152941"/>
+    <path d="M861 90H1027M879 105H927M879 145H906" fill="none"/>
+    <rect x="879" y="114" width="69" height="17" rx="4" fill="none"/>
+    <path d="M974 132L983 141L1004 117" fill="none" stroke-width="3"/>
+  </g>
+
+  <!-- Linux kernel attestation -->
+  <g stroke="#F9AC85" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M790 209H760M790 228H760M790 247H760M858 209H888M858 228H888M858 247H888M805 194V185M843 194V185M805 261V273M824 261V273M843 261V273" fill="none"/>
+    <rect x="790" y="194" width="68" height="67" rx="10" fill="#3B292A"/>
+    <path d="M824 208L841 214V227C841 237 835 243 824 248C813 243 807 237 807 227V214Z" fill="none"/>
+    <path d="M816 227L822 233L832 222" fill="none"/>
+  </g>
+</svg>
